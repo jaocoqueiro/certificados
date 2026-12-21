@@ -18,13 +18,19 @@ Clique no nome de cada certificado para abrir o PDF. Os que têm link de verific
 
 | Certificado | Data | Verificação |
 |---|---|---|
-| [Google AI Fundamentals (badge)](<GoogleAIFundamentals_Badge20260811-21-vvvntt.pdf>) | 11/08/2026 | [Credly](https://www.credly.com/go/55GzkUab) |
+| [AI Fundamentals](<certificado-AI Fundamentals.pdf>) | 11/08/2026 | [Coursera](https://coursera.org/verify/KV8D74NLVTY4) · [Credly](https://www.credly.com/go/55GzkUab) |
 | [AI for Brainstorming and Planning](<certificado-coursera-aiForBrainstorming.pdf>) | 24/11/2026 | [Coursera](https://coursera.org/verify/2W4O03G5UEXN) |
 | [AI for Research and Insights](<certificado-coursera-aiForResearchNInsights.pdf>) | 25/11/2026 | [Coursera](https://coursera.org/verify/2HKFD2E7UGXZ) |
 | [AI for Writing and Communicating](<certificado-AI for Writing and Communicating.pdf>) | 26/11/2026 | [Coursera](https://coursera.org/verify/SJYVZX3P1EI8) |
 | [AI for Content Creation](<certificado-AI for Content Creation.pdf>) | 27/11/2026 | [Coursera](https://coursera.org/verify/TMCNAB3YSWWT) |
 
-<img src="google-ai-fundamentals.png" alt="Badge Google AI Fundamentals" width="150">
+<p>
+  <img src="badge-ai-fundamentals.png" alt="Badge AI Fundamentals" width="110">
+  <img src="badge-ai-brainstorming.png" alt="Badge AI for Brainstorming and Planning" width="110">
+  <img src="badge-ai-research.png" alt="Badge AI for Research and Insights" width="110">
+  <img src="badge-ai-writing.png" alt="Badge AI for Writing and Communicating" width="110">
+  <img src="badge-ai-content-creation.png" alt="Badge AI for Content Creation" width="110">
+</p>
 
 ## 🐍 Fundação Bradesco (Escola Virtual) – Programação
 
@@ -39,7 +45,7 @@ Clique no nome de cada certificado para abrir o PDF. Os que têm link de verific
 
 > Os certificados da Fundação Bradesco podem ser validados pelo código de autenticidade impresso em cada PDF, no portal da Escola Virtual.
 
-## 📚 Nivelamento acadêmico
+## 📚 Cruzeiro do Sul Virtual – Nivelamento acadêmico
 
 | Certificado | Data | Carga horária |
 |---|---|---|
